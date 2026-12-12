@@ -4,7 +4,6 @@ __pycache__/
 venv/
 env/
 .venv/
-test_files/
 *.txt
 *.bin
 *.cmp
